@@ -323,9 +323,6 @@ struct RTreeValueOps
 {
     /// Calculate bounding box for the given item
     static B calc_bound_box(E const & item);
-
-    /// Calculate bounding box for a group of items
-    static B calc_group_bound_box(std::vector<E> const & items);
 }; /* end struct RTreeValueOps */
 
 /**
